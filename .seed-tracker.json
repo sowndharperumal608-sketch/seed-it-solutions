@@ -13,8 +13,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.2-print-newline-escape-sequence",
       "lastSolvedAt": "2026-12-18T10:46:18.460Z"
+    },
+    "Q0.181": {
+      "questionId": "Q0.181",
+      "title": "Check Palindrome Number",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "java",
+      "languages": [
+        "java"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.181-check-palindrome-number",
+      "lastSolvedAt": "2026-12-25T04:07:16.152Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T10:46:18.460Z"
+  "lastSynced": "2026-12-25T04:07:16.152Z"
 }
