@@ -66,9 +66,9 @@
       "folderPath": "Problems/Level-1/General/Q0.181-check-palindrome-number",
       "lastSolvedAt": "2026-12-26T02:05:09.028Z"
     },
-    "Q0.174": {
-      "questionId": "Q0.174",
-      "title": "Find Maximum Digit in a Number",
+    "Q0.233": {
+      "questionId": "Q0.233",
+      "title": "Count Elements Greater Than All Prior Elements",
       "level": 1,
       "category": "General",
       "difficulty": "Easy",
@@ -76,10 +76,10 @@
       "languages": [
         "java"
       ],
-      "folderPath": "Problems/Level-1/General/Q0.174-find-maximum-digit-in-a-number",
-      "lastSolvedAt": "2026-12-29T15:18:18.733Z"
+      "folderPath": "Problems/Level-1/General/Q0.233-count-elements-greater-than-all-prior-elements",
+      "lastSolvedAt": "2026-12-29T15:18:20.048Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-29T15:18:18.734Z"
+  "lastSynced": "2026-12-29T15:18:20.048Z"
 }
